@@ -1,0 +1,246 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+
+.navbar {
+  height: 60px;
+  width: auto;
+  background-color: black;
+  color: white;
+  align-items: center;
+  justify-content: space-evenly;
+  display: flex;
+  cursor: pointer;
+}
+
+.nav-logo {
+  height: 60px;
+  width: 100px;
+}
+.logo {
+  background-image: url("./assets/amazon_logo.png");
+  height: 50px;
+  width: 100px;
+  background-size: cover;
+}
+
+.first-text {
+  font-size: 0.85rem;
+  color: #cccccc;
+  margin-left: 15px;
+}
+
+.location {
+  color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+}
+
+.second-text {
+  margin-right: 3px;
+  font-weight: 800;
+}
+
+.search-box {
+  height: 40px;
+  width: 620px;
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+}
+.search-select {
+  height: 40px;
+  width: 60px;
+  background-color: #ecdfdffb;
+  border-top-left-radius: 4px;
+  border-bottom-left-radius: 4px;
+  border: none;
+}
+.search-input {
+  height: 40px;
+  width: 100%;
+  border-top-left-radius: 4px;
+  border-bottom-left-radius: 4px;
+}
+
+.search-input:hover {
+  border: 2px solid yellow;
+}
+.search-icon {
+  height: 40px;
+  width: 60px;
+  background-color: yellow;
+  border-radius: 4px;
+  font-size: 1.5rem;
+  padding: 10px;
+  font-weight: 900;
+  color: #000;
+  border-top-left-radius: 4px;
+  border-bottom-left-radius: 4px;
+}
+
+.first-para {
+  color: #cccccc;
+  font-size: small;
+}
+
+.second-para {
+  color: white;
+  font-weight: 800;
+}
+
+.cart-section {
+  font-size: 1rem;
+  color: white;
+}
+
+/* panel box */
+.panel-box {
+  height: 60px;
+  width: auto;
+  background-color: #222f3d;
+  display: flex;
+  align-items: center;
+  justify-content: space-evenly;
+  color: white;
+  cursor: pointer;
+}
+.panel-options p {
+  display: inline;
+  margin: 15px;
+}
+.panel-options {
+  width: 70%;
+  font-size: 0.85rem;
+}
+.panel-deals {
+  font-size: 0.9rem;
+  font-weight: 700;
+}
+
+/* css for hero section */
+
+.hero-section {
+  height: 300px;
+  width: auto;
+  background-image: url("./hero_image.jpg");
+  background-size: cover;
+  display: flex;
+  align-items: flex-end;
+  justify-content: center;
+}
+
+.hero-msg {
+  height: 40px;
+  width: 80%;
+  background-color: #fff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  margin-bottom: 25px;
+  font-weight: 500;
+  font-size: 14px;
+}
+
+.hero-msg a {
+  color: #007185;
+  cursor: pointer;
+}
+
+/* shop section css for cards */
+.shop-section {
+  display: flex;
+  justify-content: space-evenly;
+  flex-wrap: wrap;
+  background-color: #fff;
+}
+.box {
+  height: 400px;
+  width: 23%;
+  background-color: white;
+  padding: 20px 0px 15px;
+  margin-top: 15px;
+}
+.box-content {
+  margin-left: 1rem;
+  margin-right: 1rem;
+}
+.box-img {
+  height: 300px;
+  background-size: cover;
+  margin-top: 1rem;
+  margin-bottom: 1rem;
+}
+.box-content p {
+  color: #007185;
+  cursor: pointer;
+}
+
+/* ============FOOTER CSS============================= */
+
+footer {
+  margin-top: 15px;
+}
+.foot-panel {
+  background-color: #37475a;
+  color: white;
+  height: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 0.85rem;
+  cursor: pointer;
+}
+.foot-panel2 {
+  background-color: #222f3d;
+  color: white;
+  height: 500px;
+  display: flex;
+  justify-content: space-evenly;
+}
+ul {
+  margin-top: 20px;
+}
+ul a {
+  display: block;
+  font-size: 0.85rem;
+  margin-top: 10px;
+  color: #dddddd;
+}
+
+.foot-panel3 {
+  background-color: #222f3d;
+  color: white;
+  border-top: 0.5px solid white;
+  height: 70px;
+  display: flex;
+  justify-content: center;
+}
+.logo {
+  background-image: url("amazon_logo.png");
+  background-size: cover;
+  height: 50px;
+  width: 100px;
+}
+.foot-panel4 {
+  background-color: #0f1111;
+  color: white;
+  height: 90px;
+  font-size: 0.8rem;
+  text-align: center;
+}
+.pages {
+  padding-top: 25px;
+}
+.copyright {
+  padding-top: 5px;
+}
